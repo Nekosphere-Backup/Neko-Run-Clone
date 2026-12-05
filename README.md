@@ -1,3 +1,7 @@
+> **Mirror backup of [Nekomo-App/Neko-Run](https://github.com/Nekomo-App/Neko-Run)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Neko Run
 
 A Chrome-dino style pixel cat runner by the Nekomo community. Dodge cucumbers and crows, grab fish, chase a high score — or play the full story journey across three worlds, race friends online in real time, climb the leaderboards, and run to your own chiptune soundtrack.
@@ -200,4 +204,3 @@ Before installing, you can confirm and scan any APK or file from this repository
 - **[Malwarebytes](https://www.malwarebytes.com/mwb-download)** / **[Avast One](https://www.avast.com/free-antivirus-download)** &mdash; free on-device antivirus; scan the APK directly before installing.
 
 Official download pages: <https://nekomoapp.netlify.app> &middot; per-file SHA-256 + one-tap scan links on the [beta page](https://nekomoapp.netlify.app/beta#verify). Only install builds linked from this repository or the official site.
-
